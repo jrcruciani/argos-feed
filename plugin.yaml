@@ -1,0 +1,7 @@
+name: argos-feed
+version: "0.1.0"
+requires_hermes: ">=1.0.4"
+author: J.R. Cruciani
+description: "Turn sensor updates into a local, reviewable feed with deadline ordering and opt-in topic preferences."
+provides_tools:
+  - argos_feed

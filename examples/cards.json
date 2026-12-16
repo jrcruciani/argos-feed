@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Winter open call",
+    "url": "https://example.org/exhibition",
+    "tags": [
+      "art",
+      "photography"
+    ],
+    "summary": "A study of unused spaces.",
+    "action": "Check the exhibition rights."
+  },
+  {
+    "title": "Reader API release",
+    "url": "https://example.org/docs",
+    "tags": [
+      "engineering",
+      "release"
+    ],
+    "summary": "A new metadata format.",
+    "action": "Compare the migration notes."
+  }
+]
